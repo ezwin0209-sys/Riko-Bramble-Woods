@@ -1,0 +1,9 @@
+BRAMBLE WOODS - BACKGROUND FOREST ISOLATION TEST
+Blender: 5.3.0
+Blend: C:\Users\abdo\Riko_Bramble_Woods_Prototype_05\Bramble_Woods_Prototype_05_BW08_Trees_Traps_Enemies_BW09_Level_Layout_BW09_Level_Layout_BW09_Level_Layout.blend
+Temporarily hidden collection: "10 - Background forest"
+Original hide_render: False
+
+RENDERS:
+SIDE: SUCCESS - C:\Users\abdo\Riko_Bramble_Woods_Prototype_05\Bramble_Woods_Prototype_05_BW08_Trees_Traps_Enemies_BW09_Level_Layout_BW09_Level_Layout_BW09_Level_Layout_NO_BACKGROUND_FOREST_SIDE.png
+OVERVIEW: SUCCESS - C:\Users\abdo\Riko_Bramble_Woods_Prototype_05\Bramble_Woods_Prototype_05_BW08_Trees_Traps_Enemies_BW09_Level_Layout_BW09_Level_Layout_BW09_Level_Layout_NO_BACKGROUND_FOREST_OVERVIEW.png
